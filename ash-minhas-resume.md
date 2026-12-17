@@ -63,6 +63,10 @@ I owned solution architecture, client relationships and delivery for consulting 
 - Once we won the work, I recruited and staffed teams within agreed delivery budgets. I led delivery through managers who ran the offshore teams day to day.
 - At BP, I recruited six developers for a new nine-person team in Chicago. For New York City, I wrote integration services for a production platform that connected multiple agencies.
 
+> “He is one of the sharpest and most astute technology solution architects I have worked with …”
+>
+> — **Michael J. Jabbour** · Managed Ash directly · 2019 · [LinkedIn](https://www.linkedin.com/in/ashminhas/details/recommendations/)
+
 #### BPme · A new team and two markets in six months
 
 The London and Romania teams had no capacity to add pre-ordering. After reviewing the architecture with the UK team, I proposed a way for Chicago to build and release the feature independently.
