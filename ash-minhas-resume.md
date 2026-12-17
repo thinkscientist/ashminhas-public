@@ -4,23 +4,30 @@
 
 Jersey City, NJ · [ashminhas@gmail.com](mailto:ashminhas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ashminhas/)
 
-I’ve spent 20 years building teams and designing software for banks, government agencies and large enterprises. At Lloyds, I helped set the technical strategy and led delivery of a mobile banking rebuild involving 49 people across three brands. In New York, I wrote services that let city agencies share data. At IBM, I’ve helped financial services executives prioritize generative AI use cases and worked with IBM Research to test new models at launch.
+I’m a technology leader with 20 years in engineering and architecture. At Lloyds, I led a 49-person effort to rebuild mobile banking across three brands. At IBM, I built international teams and led consulting engagements typically worth $1M–$10M. I’ve advised financial institutions on AI investments and tested new models with IBM Research at launch. I’m a co-inventor on two US patents.
 
 [Portfolio](https://www.ashminhas.com/) · [Two-page PDF](https://www.ashminhas.com/ash-minhas-resume.pdf)
 
 ## Experience
 
-### IBM — Practice Manager, Technical Content (IBM Creative)
+### IBM
 
-_Oct 2024 – present · New York, NY_
+_Oct 2017 – present · New York, NY_
 
-I lead a team of seven and set technical direction for AI and software engineering demos. We evaluate tools together. I design my own examples, review the team’s architecture and approve code changes before publication.
+#### Practice Manager, Technical Content · IBM Creative
 
-- I hire and develop my direct reports, manage performance reviews and promotions, and make salary recommendations.
-- Two people earned promotions on my team. I coached two others who moved into developer advocacy and technical education.
-- I worked with IBM Research on launch-day testing for Granite 3 and 3.1, troubleshooting runtime compatibility on Ollama and watsonx.
+_Oct 2024 – present_
 
-#### Teaching engineering practices through code review
+Title updated during IBM’s September 1 reorganization.
+
+I lead a team of seven and set technical direction for AI and software engineering demos. I review architecture and code and work with IBM Research and product teams to test new technology before developers use it. I’m responsible for hiring, performance reviews, salary recommendations and promotions.
+
+- I tested Granite 3 and 3.1 on Ollama and watsonx at launch and worked with IBM Research to resolve compatibility issues.
+- I set expectations for code quality and review, then asked the team to design the standards and automated checks for our public GitHub repository.
+- I promoted two team members and coached two others who moved into developer advocacy and technical education.
+- I led my team in selecting use cases and building technical demos for the launch of IBM Bob.
+
+##### Teaching engineering practices through code review
 
 Several team members were new to version control and containerization. I taught those fundamentals, then asked the team to set up our public GitHub repository and decide how contributions should work.
 
@@ -28,42 +35,43 @@ They wrote the coding standards and contribution guidelines and implemented auto
 
 [IBM Labs developer tutorials on GitHub](https://github.com/IBM-Labs/developer-tutorials)
 
-#### Granite and IBM Bob launch readiness
+##### Granite and IBM Bob launch readiness
 
 An example that worked on one runtime could fail on another. On release day I reported problems directly to IBM Research, worked with the researchers to get the models running and checked that developers could reproduce our examples.
 
-With early access to IBM Bob, I worked with the product team to understand its capabilities. My team and I chose the use cases together. I guided the team as they designed and built the launch demos and tutorials.
+Early access to IBM Bob gave us time to explore the product with its developers. My team and I chose software engineering tasks that would show what Bob could do. I reviewed the code and demos before publication.
 
 [Read the Granite case study](https://www.ashminhas.com/work/ibm-ai/)
 
-### IBM Innovation Studio — Engagement Leader
+#### Engagement Leader · IBM Innovation Studio
 
-_Jul 2022 – Oct 2024 · New York, NY_
+_Jul 2022 – Oct 2024_
 
-Working with IBM account teams and technical specialists, I designed and led 51 executive engagements across 11 countries. Together, these engagements influenced $405M in IBM’s sales pipeline. Account teams helped me understand each client’s priorities so I could set the agenda and bring in the right engineers and researchers.
+I designed and led 51 executive engagements across 11 countries with IBM account teams and technical specialists. Together, these engagements influenced $405M in IBM’s sales pipeline. Clients were weighing investments in IBM Z mainframes, storage hardware, other enterprise technologies and consulting services.
 
-- I brought executive vice presidents and business unit leaders together with heads of engineering, architecture and innovation to evaluate investment options.
-- For financial services clients, I developed a repeatable way to prioritize generative AI use cases against business value, implementation effort, data availability and regulatory constraints.
+- I worked with account teams to understand each client’s priorities, then set the agenda and brought in the right IBM specialists.
+- I tailored each workshop to the decision at hand. I used IBM Design Thinking and Gamestorming techniques to help executive vice presidents, business unit leaders and heads of engineering and architecture compare options.
+- For financial services clients evaluating generative AI, I adapted the Market Opportunity Navigator to compare potential value with implementation effort, data availability and regulatory constraints.
 
-#### How executives compared generative AI investments
+##### How executives compared generative AI investments
 
-I adapted the Market Opportunity Navigator into a set of exercises and templates that I reused across client workshops. Business leaders identified where AI might change an outcome. Engineering leaders assessed the work involved and whether they could use the data they needed.
+I created reusable exercises and templates for these AI workshops. Business leaders identified where AI might change an outcome. Engineering leaders assessed the work involved and whether they could use the data they needed.
 
 We mapped the opportunities on a value-versus-feasibility matrix. It gave executives a common basis for deciding what to investigate first and made data and regulatory constraints visible to the account teams responsible for follow-up.
 
 [Read the AI strategy case study](https://www.ashminhas.com/work/ai-strategy/)
 
-### IBM Consulting · IBM iX — Technology Lead
+#### Technology Lead · IBM Consulting · IBM iX
 
-_Oct 2017 – Jul 2022 · New York, NY_
+_Oct 2017 – Jul 2022_
 
-I owned solution architecture, client relationships and delivery for consulting engagements typically worth $1M–$10M. I stayed involved from the first proposal through staffing, technical delivery and production rollout.
+I owned architecture, delivery and client relationships for engagements typically worth $1M–$10M. I staffed projects within agreed budgets and led delivery through managers who ran the offshore teams day to day.
 
-- I wrote proposals, statements of work and RFP responses. I compared vendors and build-versus-buy options, estimated engineering effort and presented recommendations to executives.
-- Once we won the work, I recruited and staffed teams within agreed delivery budgets. I led delivery through managers who ran the offshore teams day to day.
-- At BP, I recruited six developers for a new nine-person team in Chicago. For New York City, I wrote integration services for a production platform that connected multiple agencies.
+- I wrote proposals, statements of work and RFP responses, estimated engineering effort and advised executives on vendors and build-versus-buy decisions.
+- At BP, I recruited six developers for a new nine-person team in Chicago. We launched pre-ordering in two markets within six months of starting recruitment.
+- For New York City, I led the move to Azure and wrote integration services for a production platform that connected multiple agencies.
 
-#### BPme · A new team and two markets in six months
+##### BPme · A new team and two markets in six months
 
 The London and Romania teams had no capacity to add pre-ordering. After reviewing the architecture with the UK team, I proposed a way for Chicago to build and release the feature independently.
 
@@ -71,7 +79,7 @@ I recruited six developers and worked with a project manager and a business anal
 
 [Read the BP case study](https://www.ashminhas.com/work/bpme/)
 
-#### New York City · Secure data sharing across agencies
+##### New York City · Secure data sharing across agencies
 
 The city had chosen Azure to replace a legacy on-premises system. I defined the target architecture and migration approach and led the team building the infrastructure for secure data exchange between agencies.
 
@@ -79,7 +87,7 @@ I built microservices on Azure App Service to close gaps in the existing integra
 
 [Read the Azure case study](https://www.ashminhas.com/work/nyc-data/)
 
-#### NYC schools · 300,000 iPads in four weeks
+##### NYC schools · Provisioning 300,000 iPads in four weeks
 
 When schools closed during COVID-19, we had four weeks to provision 300,000 iPads. I worked with Apple on a repeatable configuration package, agreed device settings with the Department of Education and coordinated activation with carriers and staging vendors.
 
@@ -87,21 +95,23 @@ I designed reporting that traced each iPad to its software, technician and workb
 
 [Read the NYC schools case study](https://www.ashminhas.com/work/nyc-schools/)
 
-#### NYC Social Services · Shared engineering standards
+##### NYC Social Services · Shared engineering standards
 
 Teams at the Department of Homeless Services used different approaches to design and development. I defined shared standards and worked with designers and engineers to build reusable Angular components. We developed training and taught roughly 70–80 staff how to use the approach.
 
-### Lloyds Banking Group — Mobile Platform Engineering Lead (contract)
+### Lloyds Banking Group
 
 _Jan – Aug 2017 · London, UK_
 
+#### Mobile Platform Engineering Lead (contract)
+
 I helped define the technical strategy for Mobile 3.0 and led delivery of the rebuilt iOS and Android banking apps. Our 49-person team launched a shared codebase and delivery pipelines for Lloyds Bank, Halifax and Bank of Scotland.
 
-- I hired engineers and helped organize feature teams and engineering guilds. The programme brought together 14 iOS developers, 14 Android developers, 12 testers, five business analysts and four UX designers.
+- I hired engineers and helped organize feature teams and engineering guilds. The program brought together 14 iOS developers, 14 Android developers, 12 testers, five business analysts and four UX designers.
 - I introduced cloud testing with Perfecto. We automated over 80% of test cases and shortened regression testing across the three brands.
-- I helped build the DevOps team and connected Jira and engineering tools to live dashboards so feature teams could track delivery across the programme.
+- I helped build the DevOps team and connected Jira and engineering tools to live dashboards so feature teams could track delivery across the program.
 
-#### Replacing manual device testing across three brands
+##### Replacing manual device testing across three brands
 
 Testers had to find a physical phone, connect it to a computer and install a build before running a test. Every new feature added to the regression workload across brands and operating systems.
 
@@ -109,20 +119,22 @@ I introduced Perfecto, and the team moved regression tests to cloud-hosted devic
 
 [Read the Lloyds case study](https://www.ashminhas.com/work/lloyds/)
 
-#### Proving Mac security controls before procurement
+##### Proving Mac security controls before procurement
 
 Developers had to leave their MacBooks in the office because the bank couldn’t enforce the same controls it used on Windows. I negotiated access to a Jamf environment before procurement, configured the policies and demonstrated remote management on working Macs. IT security approved off-site use of the managed devices.
 
-### IBM Consulting — Mobile Architect · Apple and IBM partnership
+### IBM Consulting
 
 _Oct 2014 – Dec 2016 · London, UK_
+
+#### Mobile Architect · Apple and IBM partnership
 
 I joined the Apple and IBM partnership early to help enterprise clients identify where mobile technology could improve day-to-day work. I worked with local Apple teams to bring clients to design workshops in Cupertino and turn the findings into business cases, architectures and delivery plans.
 
 - To test our assumptions, I spent my first few days on the BSH project shadowing a field service engineer on washing machine repair calls across London. Those visits helped us decide what the iPad app needed to do and which skills to look for as we built the team.
 - As Citi’s solution architect for Apple Watch, I proposed an independent release strategy that kept the bank ready for launch despite an unknown deadline.
 
-#### BSH Hausgeräte · What we learned on repair calls
+##### BSH Hausgeräte · What we learned on repair calls
 
 I watched the engineer wait for a laptop to start up just to update a single field. During one repair, a neighbor came over to ask about supplies. That told us how much customers trusted the engineer’s advice. We saw two ways the iPad could help. It could speed up routine updates and, through bInforming, help engineers recommend parts, accessories and replacement appliances.
 
@@ -130,7 +142,7 @@ I worked with BSH and Apple to define the apps’ requirements. We based the bus
 
 [Apple’s BSH Hausgeräte case study](https://www.apple.com/business/enterprise/success-stories/manufacturing/bsh/)
 
-#### Citi · Banking on Apple Watch before launch
+##### Citi · Banking on Apple Watch before launch
 
 We had limited access to Apple Watch hardware and no confirmed launch date. I proposed a separate app with a small set of banking features so the work could progress outside the main banking app’s release cycle.
 
@@ -138,21 +150,25 @@ I coordinated security and integration decisions with Citi and IBM leadership an
 
 [Read the Citi case study](https://www.ashminhas.com/work/citibank/)
 
-### Transport for London — Digital Architect (contract)
+### Transport for London
 
 _2013 – 2014 · London, UK_
+
+#### Digital Architect (contract)
 
 I led the integration of Congestion Charge services into TfL’s rebuilt website. I defined interfaces with the new outsourcing provider, worked with designers on the driver experience and coordinated business requirements across both teams.
 
 - I contributed to wider architecture discussions about hosting the web applications on AWS and supporting continuous integration and delivery.
 
-### IBM Global Business Services & IBM Interactive — Architect
+### IBM Global Business Services & IBM Interactive
 
 _2011 – 2013 · UK_
 
+#### Architect
+
 I designed security improvements for O2’s PCI DSS 2.0 assessment, then moved into digital experience architecture. I worked on proposals for websites and content management systems, then led the architecture for adapting Jaguar Land Rover’s virtual showroom to dealerships across multiple markets.
 
-#### Jaguar Land Rover · From prototype to dealership
+##### Jaguar Land Rover · From prototype to dealership
 
 The motor show prototype supported one car and a handful of options. I worked with Eutechnyx to define how its Unity engine would render any configuration a dealer could order in their market.
 
@@ -162,9 +178,11 @@ Each vehicle model occupied several gigabytes. I designed unattended distributio
 
 [Read the Jaguar Land Rover case study](https://www.ashminhas.com/work/jaguar-land-rover/)
 
-### Computer Sciences Corporation — Storage Engineer to Solution Architect & Staff Manager
+### Computer Sciences Corporation
 
 _2006 – 2011 · UK_
+
+#### Storage Engineer to Solution Architect & Staff Manager
 
 I joined CSC as a graduate storage engineer and progressed into solution architecture and people management. I managed six architects and grew a global community of more than 2,000 architects who shared designs and engineering practices.
 
