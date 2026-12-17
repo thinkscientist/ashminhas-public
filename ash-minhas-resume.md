@@ -192,14 +192,33 @@ I joined CSC as a graduate storage engineer and progressed into solution archite
 - Stanford University and DeepLearning.AI — Machine Learning Specialization, 2023
 - DeepLearning.AI — Generative AI with Large Language Models, 2023
 
+## Applied AI and engineering
+
+[Generative AI for Software Development Professional Certificate](https://www.deeplearning.ai/certificates/c671dff3-b370-4010-9793-db7ccb3ac50e) — DeepLearning.AI, 2026
+
+Selected coursework on [DeepLearning.AI](https://www.deeplearning.ai/u/01JBSVN4CGVY9G3MSYR1Y5ARD2?usp=sharing)
+
+- **LLM architecture and optimization** — Transformer architecture, inference with vLLM and model quantization
+- **Agentic AI** — LangGraph, multi-agent systems with crewAI and voice agents
+- **AI application development** — MCP, LangChain and retrieval-augmented generation with LlamaIndex
+- **AI-assisted engineering** — Using Claude Code as an agentic coding assistant
+
 ## Selected credentials
+
+### AI and engineering
+
+- [Trustworthy AI and AI Ethics](https://www.credly.com/badges/7f4849c6-ea0e-482b-ba0c-9e2d7a21dd39) — IBM, 2023
+- [Enterprise Design Thinking – Team Essentials for AI](https://www.credly.com/badges/b52b76a6-10f0-4098-8353-2534e726a652) — IBM, 2023
+
+### Leadership and business strategy
 
 - [License to Lead – First-Line Manager](https://www.credly.com/badges/a039496e-a2b1-4c0d-9a5b-982261a36b59) — IBM, 2026
 - [Product Leadership](https://www.credly.com/badges/b2200711-b98d-4c95-94e6-2531455a13f8) — Section AI, 2022
 - [Management Accelerator, Asian Leadership Academy](https://www.credly.com/badges/c7bbb98b-5566-4ec7-9c15-ef68e14de41a) — McKinsey & Company, 2024
 - [Business Strategy](https://www.credly.com/badges/ed41dc84-e018-40b3-ad86-281348ba2e5e) — McKinsey & Company, 2024
-- [Trustworthy AI and AI Ethics](https://www.credly.com/badges/7f4849c6-ea0e-482b-ba0c-9e2d7a21dd39) — IBM, 2023
-- [Enterprise Design Thinking – Team Essentials for AI](https://www.credly.com/badges/b52b76a6-10f0-4098-8353-2534e726a652) — IBM, 2023
+
+### Mentoring and professional development
+
 - [IBM Mentor – Architect](https://www.credly.com/badges/25c771ae-b10f-4baa-8015-88dd90d8a9f3) — IBM, 2020
 - [IBM Mentor – Developer](https://www.credly.com/badges/b9596be3-ba87-408a-8e74-f6f40d578790) — IBM, 2020
 
