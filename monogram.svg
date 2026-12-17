@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 36">
-  <style>
-    @media (prefers-color-scheme: dark) {
-      path:first-of-type { fill: #f1f5ff; }
-      path:last-of-type { fill: #83afff; }
-    }
-  </style>
-  <path fill="#0a1528" d="M0 34 15 2h7l10 21L42 2h7l15 32h-9L45.4 13.4 35.7 34h-7.5l-9.7-20.6L9 34Z"/>
-  <path fill="#1657f6" d="m14 34 4.5-9.6L23 34Zm27 0 4.5-9.6L50 34Z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="36" viewBox="-4 -4.235294 152 80.470588" role="img" aria-label="Ash Minhas"><style>@media (prefers-color-scheme:dark){path:first-of-type{fill:#f1f5ff}path:last-of-type{fill:#83afff}}</style><g transform="translate(0 4)"><path fill="#0a1528" fill-rule="evenodd" d="M0 64 26 0H40L59 45 72 0H86L101 34 116 0H130L144 64H127L121 29 106 60H96L81 29 71 64H50L33 21 17 64Z"/><path fill="#1657f6" fill-rule="evenodd" d="M22.5 55 33 30 43.5 55Z"/></g></svg>
