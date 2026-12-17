@@ -115,14 +115,14 @@ _Oct 2014 – Dec 2016 · London, UK_
 
 I joined the Apple and IBM partnership early to help enterprise clients identify where mobile technology could improve day-to-day work. I worked with local Apple teams to bring clients to design workshops in Cupertino and turn the findings into business cases, architectures and delivery plans.
 
-- I proposed bInforming after riding along with BSH service engineers, then designed the architecture and built a delivery team across Romania and Germany.
+- To test our assumptions, I spent my first few days on the BSH project shadowing a field service engineer on washing machine repair calls across London. Those visits helped us decide what the iPad app needed to do and which skills to look for as we built the team.
 - As Citi’s solution architect for Apple Watch, I proposed an independent release strategy that kept the bank ready for launch despite an unknown deadline.
 
-#### BSH Hausgeräte · From repair visits to a sales opportunity
+#### BSH Hausgeräte · What we learned on repair calls
 
-In London I saw engineers reopen a Windows laptop just to change a single field. I also saw how much customers trusted their advice. One neighbor came over during a repair to ask about supplies. That observation shaped my proposal for an iPad app that let engineers recommend parts, accessories and replacement appliances.
+I watched the engineer wait for a laptop to start up just to update a single field. During one repair, a neighbor came over to ask about supplies. That told us how much customers trusted the engineer’s advice. We saw two ways the iPad could help. It could speed up routine updates and, through bInforming, help engineers recommend parts, accessories and replacement appliances.
 
-I built a business case around time saved in the field and a projected five-year payback. When BSH chose closer integration with SAP, I outlined the trade-offs and rearchitected the solution to work with SAP Mobile Platform. I interviewed engineers in Romania and worked with the client-facing team in Munich.
+I worked with BSH and Apple to define the apps’ requirements. We based the business case on time saved in the field and projected a five-year payback. When BSH chose closer integration with SAP, I outlined the trade-offs and rearchitected the solution to work with SAP Mobile Platform. I interviewed engineers in Romania and worked with the client-facing team in Munich.
 
 [Apple’s BSH Hausgeräte case study](https://www.apple.com/business/enterprise/success-stories/manufacturing/bsh/)
 
