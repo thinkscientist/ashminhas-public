@@ -122,7 +122,7 @@ I joined the Apple and IBM partnership early to help enterprise clients identify
 
 In London I saw engineers reopen a Windows laptop just to change a single field. I also saw how much customers trusted their advice. One neighbor came over during a repair to ask about supplies. That observation shaped my proposal for an iPad app that let engineers recommend parts, accessories and replacement appliances.
 
-I built a business case around time saved in the field and a projected five-year payback. When BSH chose closer integration with SAP, I outlined the trade-offs and recruited a specialist in SAP Mobile Platform. I interviewed engineers in Romania and worked with the client-facing team in Munich.
+I built a business case around time saved in the field and a projected five-year payback. When BSH chose closer integration with SAP, I outlined the trade-offs and rearchitected the solution to work with SAP Mobile Platform. I interviewed engineers in Romania and worked with the client-facing team in Munich.
 
 [Apple’s BSH Hausgeräte case study](https://www.apple.com/business/enterprise/success-stories/manufacturing/bsh/)
 
