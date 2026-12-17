@@ -4,7 +4,7 @@
 
 Jersey City, NJ · [ashminhas@gmail.com](mailto:ashminhas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ashminhas/)
 
-I’ve spent 20 years building teams and designing software for banks, government agencies and large enterprises. At Lloyds, I led 49 people through a mobile banking rebuild. In New York, I wrote services that let city agencies share data. At IBM, I’ve helped financial services executives decide where to invest in generative AI and worked with IBM Research to test new models at launch.
+I’ve spent 20 years building teams and designing software for banks, government agencies and large enterprises. At Lloyds, I helped set the technical strategy and led delivery of a mobile banking rebuild involving 49 people across three brands. In New York, I wrote services that let city agencies share data. At IBM, I’ve helped financial services executives prioritize generative AI use cases and worked with IBM Research to test new models at launch.
 
 [Portfolio](https://www.ashminhas.com/) · [Two-page PDF](https://www.ashminhas.com/ash-minhas-resume.pdf)
 
@@ -32,7 +32,7 @@ They wrote the coding standards and contribution guidelines and implemented auto
 
 An example that worked on one runtime could fail on another. On release day I reported problems directly to IBM Research, worked with the researchers to get the models running and checked that developers could reproduce our examples.
 
-With early access to IBM Bob, I worked with the product team to understand its capabilities. My team and I chose the engineering tasks worth demonstrating, and I led the development of the launch demos and tutorials.
+With early access to IBM Bob, I worked with the product team to understand its capabilities. My team and I chose the use cases together. I guided the team as they designed and built the launch demos and tutorials.
 
 [Read the Granite case study](https://www.ashminhas.com/work/ibm-ai/)
 
@@ -40,7 +40,7 @@ With early access to IBM Bob, I worked with the product team to understand its c
 
 _Jul 2022 – Oct 2024 · New York, NY_
 
-I designed and led 51 executive engagements across 11 countries that influenced $405M in IBM’s sales pipeline. I worked with account teams to identify the client’s business problem, set the agenda and bring in the right engineering and research specialists.
+Working with IBM account teams and technical specialists, I designed and led 51 executive engagements across 11 countries. Together, these engagements influenced $405M in IBM’s sales pipeline. Account teams helped me understand each client’s priorities so I could set the agenda and bring in the right engineers and researchers.
 
 - I brought executive vice presidents and business unit leaders together with heads of engineering, architecture and innovation to evaluate investment options.
 - For financial services clients, I developed a repeatable way to prioritize generative AI use cases against business value, implementation effort, data availability and regulatory constraints.
@@ -51,6 +51,8 @@ I adapted the Market Opportunity Navigator into a set of exercises and templates
 
 We mapped the opportunities on a value-versus-feasibility matrix. It gave executives a common basis for deciding what to investigate first and made data and regulatory constraints visible to the account teams responsible for follow-up.
 
+[Read the AI strategy case study](https://www.ashminhas.com/work/ai-strategy/)
+
 ### IBM Consulting · IBM iX — Technology Lead
 
 _Oct 2017 – Jul 2022 · New York, NY_
@@ -59,13 +61,13 @@ I owned solution architecture, client relationships and delivery for consulting 
 
 - I wrote proposals, statements of work and RFP responses. I compared vendors and build-versus-buy options, estimated engineering effort and presented recommendations to executives.
 - Once we won the work, I recruited and staffed teams within agreed delivery budgets. I led delivery through managers who ran the offshore teams day to day.
-- At BP, I built a nine-person team in Chicago. For New York City, I wrote integration services for a production platform that connected multiple agencies.
+- At BP, I recruited six developers for a new nine-person team in Chicago. For New York City, I wrote integration services for a production platform that connected multiple agencies.
 
 #### BPme · A new team and two markets in six months
 
-The London and Romania teams had no capacity to add pre-ordering. After reviewing the architecture with the UK team, I designed a way for Chicago to build and release the feature independently.
+The London and Romania teams had no capacity to add pre-ordering. After reviewing the architecture with the UK team, I proposed a way for Chicago to build and release the feature independently.
 
-I recruited six developers and worked with a project manager and a business analyst. We embedded an Azure-backed React application in BPme and used feature flags to control rollout by market. I trained BP’s contractors as they joined. The six months to launch included building the team.
+I recruited six developers and worked with a project manager and a business analyst. We embedded an Azure-backed React application in BPme and used feature flags to control rollout by market. I trained BP’s contractors as they joined. Working with BP and its retail integration partners, we launched in two markets within six months of starting recruitment.
 
 [Read the BP case study](https://www.ashminhas.com/work/bpme/)
 
@@ -75,11 +77,13 @@ The city had chosen Azure to replace a legacy on-premises system. I defined the 
 
 I built microservices on Azure App Service to close gaps in the existing integrations. We provisioned infrastructure with Terraform through Azure DevOps pipelines and managed changes in Azure DevOps. The platform went into production supporting several city applications, including e-arraignment.
 
+[Read the Azure case study](https://www.ashminhas.com/work/nyc-data/)
+
 #### NYC schools · 300,000 iPads in four weeks
 
 When schools closed during COVID-19, we had four weeks to provision 300,000 iPads. I worked with Apple on a repeatable configuration package, agreed device settings with the Department of Education and coordinated activation with carriers and staging vendors.
 
-I designed reporting that traced each iPad to its software, technician and workbench. I compared throughput across sites, projected completion dates and tested changes to the hardware and provisioning steps. We completed the rollout in four weeks.
+I designed reporting that traced each iPad to its software, technician and workbench. I used the live data to forecast completion and identify bottlenecks. Working with staging teams and technology partners, we tested changes to hardware and provisioning steps and finished in four weeks.
 
 [Read the NYC schools case study](https://www.ashminhas.com/work/nyc-schools/)
 
@@ -93,7 +97,7 @@ _Jan – Aug 2017 · London, UK_
 
 I helped define the technical strategy for Mobile 3.0 and led delivery of the rebuilt iOS and Android banking apps. Our 49-person team launched a shared codebase and delivery pipelines for Lloyds Bank, Halifax and Bank of Scotland.
 
-- I hired engineers and organized feature teams and engineering guilds. The programme brought together 14 iOS developers, 14 Android developers, 12 testers, five business analysts and four UX designers.
+- I hired engineers and helped organize feature teams and engineering guilds. The programme brought together 14 iOS developers, 14 Android developers, 12 testers, five business analysts and four UX designers.
 - I introduced cloud testing with Perfecto. We automated over 80% of test cases and shortened regression testing across the three brands.
 - I helped build the DevOps team and connected Jira and engineering tools to live dashboards so feature teams could track delivery across the programme.
 
@@ -101,7 +105,7 @@ I helped define the technical strategy for Mobile 3.0 and led delivery of the re
 
 Testers had to find a physical phone, connect it to a computer and install a build before running a test. Every new feature added to the regression workload across brands and operating systems.
 
-I moved testing onto cloud-hosted devices so automated suites could run without someone setting up each phone. The guilds gave engineers a way to share practices across feature teams as we rebuilt the platform.
+I introduced Perfecto, and the team moved regression tests to cloud-hosted devices. Automated tests could then run without anyone setting up each phone. The guilds gave engineers a way to share practices across feature teams as we rebuilt the platform.
 
 [Read the Lloyds case study](https://www.ashminhas.com/work/lloyds/)
 
@@ -146,11 +150,13 @@ I led the integration of Congestion Charge services into TfL’s rebuilt website
 
 _2011 – 2013 · UK_
 
-I designed security improvements for O2’s PCI DSS 2.0 assessment, then moved into digital experience architecture. I worked on proposals for websites and content management systems and designed Jaguar Land Rover’s virtual showroom for use in multiple markets.
+I designed security improvements for O2’s PCI DSS 2.0 assessment, then moved into digital experience architecture. I worked on proposals for websites and content management systems, then led the architecture for adapting Jaguar Land Rover’s virtual showroom to dealerships across multiple markets.
 
 #### Jaguar Land Rover · From prototype to dealership
 
-The motor show prototype supported a single car and a handful of static options. I defined the rendering API with Eutechnyx, connecting its Unity engine to an iPad app and Jaguar Land Rover’s ordering rules so customers could configure a car available in their market.
+The motor show prototype supported one car and a handful of options. I worked with Eutechnyx to define how its Unity engine would render any configuration a dealer could order in their market.
+
+I flew between the UK and Lithuania to keep Jaguar Land Rover, IBM and the engineers building the server and iPad app in sync. We worked through the dealership requirements together so the team could check what they were building against what customers could actually order.
 
 Each vehicle model occupied several gigabytes. I designed unattended distribution, software updates and central health monitoring so dealerships could add models without a technician on site.
 
@@ -178,7 +184,7 @@ I joined CSC as a graduate storage engineer and progressed into solution archite
 ## Patents
 
 - [US 11,856,478 B2](https://patents.google.com/patent/US11856478B2/en) — Double-sided two-way ranging protocol based on composite, ultrasonic tones. Co-inventor, 2023. Worked with IBM Research during the COVID-19 response to define the distance thresholds and protocols used to estimate separation between people.
-- [US 12,537,909 B2](https://patents.google.com/patent/US12537909B2/en) — Virtual field of view adjustment in live volumetric video. Co-inventor, 2026. Developed ideas for placing advertising in volumetric sports broadcasts as viewers change their viewing angle.
+- [US 12,537,909 B2](https://patents.google.com/patent/US12537909B2/en) — Virtual field of view adjustment in live volumetric video. Co-inventor, 2026. Contributed ideas for how to position advertising in volumetric sports broadcasts as viewers change their viewing angle.
 
 ## Education and credentials
 
