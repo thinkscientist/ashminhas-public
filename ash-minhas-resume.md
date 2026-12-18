@@ -4,7 +4,7 @@
 
 Jersey City, NJ · [ashminhas@gmail.com](mailto:ashminhas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ashminhas/)
 
-I’ve spent 20 years building engineering teams, shaping technology strategy and delivering enterprise software. I led a 49-person mobile banking rebuild at Lloyds, built international teams at IBM and advised banks on AI investments. I’ve staffed and led multimillion-dollar engagements while staying hands-on with cloud architecture and applied AI. I’m a co-inventor on two US patents.
+I’ve spent 20 years building engineering teams, shaping technology strategy and delivering enterprise software. At Lloyds, I led delivery across a 49-person mobile banking programme. At IBM, I built international teams and advised banks on AI investments. I’ve staffed and led multimillion-dollar engagements while staying hands-on with cloud architecture and applied AI. I’m a co-inventor on two US patents.
 
 [Portfolio](https://www.ashminhas.com/) · [Two-page PDF](https://www.ashminhas.com/ash-minhas-resume.pdf)
 
@@ -127,11 +127,11 @@ _Jan – Aug 2017 · London, UK_
 
 #### Mobile Platform Engineering Lead (contract)
 
-I helped define the technical strategy for Mobile 3.0 and led delivery of the rebuilt iOS and Android banking apps. Our 49-person team launched a shared codebase and delivery pipelines for Lloyds Bank, Halifax and Bank of Scotland.
+I led delivery across a 49-person programme to rebuild mobile banking for Lloyds Bank, Halifax and Bank of Scotland. I helped define the technical strategy for Mobile 3.0. We launched iOS and Android apps using a shared codebase and delivery pipelines.
 
-- I hired engineers and helped organize feature teams and engineering guilds. The program brought together 14 iOS developers, 14 Android developers, 12 testers, five business analysts and four UX designers.
+- I hired engineers and helped organize feature teams and engineering guilds. The teams included 14 iOS developers, 14 Android developers, 12 testers, five business analysts and four UX designers.
 - I introduced cloud testing with Perfecto. We automated over 80% of test cases and shortened regression testing across the three brands.
-- I helped build the DevOps team and connected Jira and engineering tools to live dashboards so feature teams could track delivery across the program.
+- I helped build the DevOps team and connected Jira and engineering tools to live dashboards so feature teams could track delivery across the programme.
 
 ##### Replacing manual device testing across three brands
 
