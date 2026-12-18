@@ -22,24 +22,24 @@ _Oct 2024 – present_
 
 I manage a team of seven and set engineering standards for our public code and demos. I work with IBM Research and watsonx product teams to test models before launch. I build prototypes, review architecture and approve code changes. I’m responsible for hiring, performance reviews, salary recommendations and promotions.
 
-- I developed reusable code to quantize pre-release Granite models and coached colleagues to run them independently on laptops.
+- I wrote reusable code to quantize pre-release Granite models and taught my team how to run them on laptops.
 - I tested Llama 4 on watsonx.ai before launch and developed prompts to identify exercise equipment in photos for a personal trainer demo.
 - I built a Python prototype using DeepSeek-R1 and retrieval-augmented generation (RAG) to draft responses to enterprise requests for proposals.
 - I promoted two team members and coached two others who moved into developer advocacy and technical education.
 
 ##### Preparing Granite for local inference
 
-I coordinated access to pre-release model checkpoints with IBM Research and alerted the team as new builds became available. I converted checkpoints to GGUF, quantized them and ran them on my laptop using llama.cpp and Ollama. I also tested Granite 3 and 3.1 on watsonx.ai and reported compatibility issues directly to researchers through launch day.
+I coordinated access to pre-release model checkpoints with IBM Research and alerted my team as new builds became available. I converted checkpoints to GGUF, quantized them and ran them on my laptop using llama.cpp and Ollama. I also tested Granite 3 and 3.1 on watsonx.ai and reported compatibility issues directly to researchers through launch day.
 
-I walked a colleague through my quantization code. He adapted it into a published comparison of quantization levels. Over successive releases, several team members learned to prepare and run models independently. I continued to guide use case selection and troubleshoot problems with them.
+I walked my team through my quantization code. They used it to develop a tutorial comparing quantization levels. Over successive releases, several team members learned to prepare and run models independently. I continued to guide use case selection and troubleshoot problems with them.
 
 [AI model launches](https://www.ashminhas.com/work/ibm-ai/)
 
 ##### Designing multimodal applications with Granite Vision and Llama 4
 
-A colleague and I came up with an AI stylist. I proposed using Granite Vision 3.2 to identify clothing and a separate Granite reasoning model to assemble outfits. I showed her how to package the demo in Streamlit.
+My team and I developed the concept for an AI stylist. I proposed using Granite Vision 3.2 to identify clothing and a separate Granite reasoning model to assemble outfits. I showed my team how to package the demo in Streamlit.
 
-I adapted that pattern for a personal trainer using Llama 4 Scout. I worked with the watsonx product and engineering teams to test the pre-release inference endpoint and refine the image recognition prompts. My colleague developed the tutorial, which used the same model to recommend workouts based on the available equipment.
+I adapted that pattern for a personal trainer using Llama 4 Scout. I worked with the watsonx product and engineering teams to test the pre-release inference endpoint and refine the image recognition prompts. My team turned the working prototype into a tutorial that used the same model to recommend workouts based on the available equipment.
 
 ##### Drafting enterprise proposals with DeepSeek-R1
 
@@ -47,13 +47,13 @@ My experience writing proposals at IBM Consulting inspired this prototype. Early
 
 I converted the RFP to Markdown with Docling and used LangChain to split the sources into 500-character chunks with a 50-character overlap. I generated embeddings locally with Ollama and indexed them in FAISS. The application retrieved ten passages per query for DeepSeek-R1 Distill Llama 70B on watsonx.ai.
 
-In my judgment, the result was a useful starting point that still needed substantial review. I walked a colleague through the implementation. She refined the example and wrote the tutorial we published together.
+In my judgment, the result was a useful starting point that still needed substantial review. I walked my team through the implementation. They refined the example and wrote the tutorial we published together.
 
 [DeepSeek-R1 proposal prototype](https://www.ashminhas.com/work/deepseek-rfp/)
 
 ##### Teaching engineering practices through code review
 
-Several team members were new to version control and containerization. I taught those fundamentals, then asked the team to set up our public GitHub repository and decide how contributions should work.
+Several team members were new to version control and containerization. I taught those fundamentals, then asked my team to set up our public GitHub repository and decide how contributions should work.
 
 They wrote the coding standards and contribution guidelines and implemented automated checks. I review proposed changes, challenge design choices and give final approval before code goes public.
 
