@@ -2,7 +2,7 @@
 
 **Senior engineering leadership · AI strategy · Cloud and mobile architecture**
 
-Jersey City, NJ · [ashminhas@gmail.com](mailto:ashminhas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ashminhas/)
+New York City Metropolitan Area · [ashminhas@gmail.com](mailto:ashminhas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ashminhas/)
 
 I’ve spent 20 years building engineering teams, shaping technology strategy and delivering enterprise software. At Lloyds, I led delivery across a 49-person mobile banking programme. At IBM, I built international teams and advised banks on AI investments. I’ve staffed and led multimillion-dollar engagements while staying hands-on with cloud architecture and applied AI. I’m a co-inventor on two US patents.
 
