@@ -4,7 +4,7 @@
 
 Jersey City, NJ · [ashminhas@gmail.com](mailto:ashminhas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ashminhas/)
 
-I’ve spent 20 years in engineering and architecture. I led a 49-person mobile banking rebuild at Lloyds, built international teams at IBM and advised banks on AI strategy. Today I lead a technical team and build AI prototypes. I’m a co-inventor on two US patents.
+I’ve spent 20 years building engineering teams, shaping technology strategy and delivering enterprise software. I led a 49-person mobile banking rebuild at Lloyds, built international teams at IBM and advised banks on AI investments. I’ve staffed and led multimillion-dollar engagements while staying hands-on with cloud architecture and applied AI. I’m a co-inventor on two US patents.
 
 [Portfolio](https://www.ashminhas.com/) · [Two-page PDF](https://www.ashminhas.com/ash-minhas-resume.pdf)
 
@@ -16,9 +16,11 @@ _Oct 2017 – present · New York, NY_
 
 #### Practice Manager, Technical Content · IBM Creative
 
+**Technical leadership, applied AI and engineering practices**
+
 _Oct 2024 – present_
 
-I set technical direction for a team of seven and work with IBM Research and watsonx product teams on AI model launches. I test new capabilities, build prototypes and review architecture and code. I oversee hiring, performance reviews, salary recommendations and promotions.
+I manage a team of seven and set engineering standards for our public code and demos. I work with IBM Research and watsonx product teams to test models before launch. I build prototypes, review architecture and approve code changes. I’m responsible for hiring, performance reviews, salary recommendations and promotions.
 
 - I developed reusable code to quantize pre-release Granite models and coached colleagues to run them independently on laptops.
 - I tested Llama 4 on watsonx.ai before launch and developed prompts to identify exercise equipment in photos for a personal trainer demo.
@@ -85,7 +87,7 @@ Participants left with a visual opportunity matrix and their own assessment of w
 
 _Oct 2017 – Jul 2022_
 
-I owned architecture, delivery and client relationships for engagements typically worth $1M–$10M. I staffed projects within agreed budgets and led delivery through managers who ran the offshore teams day to day.
+I led delivery through managers who ran our offshore teams day to day. On engagements typically worth $1M–$10M, I set the architecture, staffed the work within budget and was accountable to the client for delivery.
 
 - I wrote proposals, statements of work and RFP responses, estimated engineering effort and advised executives on vendors and build-versus-buy decisions.
 - At BP, I recruited six developers for a new nine-person team in Chicago. We launched pre-ordering in two markets within six months of starting recruitment.
