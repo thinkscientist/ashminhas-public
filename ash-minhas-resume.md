@@ -4,7 +4,7 @@
 
 Jersey City, NJ · [ashminhas@gmail.com](mailto:ashminhas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ashminhas/)
 
-I’m a technology leader with 20 years in engineering and architecture. At Lloyds, I led a 49-person effort to rebuild mobile banking across three brands. At IBM, I built international teams and led consulting engagements typically worth $1M–$10M. I’ve advised financial institutions on AI investments and tested new models with IBM Research at launch. I’m a co-inventor on two US patents.
+I’ve spent 20 years in engineering and architecture. I led a 49-person mobile banking rebuild at Lloyds, built international teams at IBM and advised financial institutions on AI strategy. I’m a co-inventor on two US patents.
 
 [Portfolio](https://www.ashminhas.com/) · [Two-page PDF](https://www.ashminhas.com/ash-minhas-resume.pdf)
 
@@ -18,14 +18,12 @@ _Oct 2017 – present · New York, NY_
 
 _Oct 2024 – present_
 
-Title updated during IBM’s September 1 reorganization.
-
-I lead a team of seven and set technical direction for AI and software engineering demos. I review architecture and code and work with IBM Research and product teams to test new technology before developers use it. I’m responsible for hiring, performance reviews, salary recommendations and promotions.
+I lead a seven-person technical team, set engineering standards and review architecture and code. I work with IBM Research and product teams to evaluate AI tools and build working examples for developers at launch. I oversee hiring, performance reviews, salary recommendations and promotions.
 
 - I tested Granite 3 and 3.1 on Ollama and watsonx at launch and worked with IBM Research to resolve compatibility issues.
-- I set expectations for code quality and review, then asked the team to design the standards and automated checks for our public GitHub repository.
+- I coached the team as they wrote coding standards and automated checks for our public GitHub repository. I review and approve changes before publication.
 - I promoted two team members and coached two others who moved into developer advocacy and technical education.
-- I led my team in selecting use cases and building technical demos for the launch of IBM Bob.
+- I worked with the IBM Bob product team to understand its capabilities, then led my team in choosing use cases and building launch demos.
 
 ##### Teaching engineering practices through code review
 
@@ -204,13 +202,13 @@ I joined CSC as a graduate storage engineer and progressed into solution archite
 - [US 11,856,478 B2](https://patents.google.com/patent/US11856478B2/en) — Double-sided two-way ranging protocol based on composite, ultrasonic tones. Co-inventor, 2023. Worked with IBM Research during the COVID-19 response to define the distance thresholds and protocols used to estimate separation between people.
 - [US 12,537,909 B2](https://patents.google.com/patent/US12537909B2/en) — Virtual field of view adjustment in live volumetric video. Co-inventor, 2026. Contributed ideas for how to position advertising in volumetric sports broadcasts as viewers change their viewing angle.
 
-## Education
+## Education and credentials
 
 - University of Manchester — BSc (Hons), Computation, 2006
 - Stanford University and DeepLearning.AI — Machine Learning Specialization, 2023
 - DeepLearning.AI — Generative AI with Large Language Models, 2023
 
-## Applied AI and engineering
+### Applied AI coursework
 
 [Generative AI for Software Development Professional Certificate](https://www.deeplearning.ai/certificates/c671dff3-b370-4010-9793-db7ccb3ac50e) — DeepLearning.AI, 2026
 
@@ -220,8 +218,6 @@ Selected coursework on [DeepLearning.AI](https://www.deeplearning.ai/u/01JBSVN4C
 - **Agentic AI** — LangGraph, multi-agent systems with crewAI and voice agents
 - **AI application development** — MCP, LangChain and retrieval-augmented generation with LlamaIndex
 - **AI-assisted engineering** — Using Claude Code as an agentic coding assistant
-
-## Selected credentials
 
 ### AI and engineering
 
