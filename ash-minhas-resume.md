@@ -170,7 +170,7 @@ Citi wanted to be first to market. We had limited access to Apple Watch hardware
 
 I coordinated security and integration decisions with Citi and IBM leadership and co-led developers, testers and business analysts across New York and California. We kept a tested build ready to release each week.
 
-The 120-day build was part of my work with Citi from October 2014 to May 2015. I spent part of that time on a full rewrite of Citi’s banking app, which the team went on to ship.
+We built Citi Mobile Lite in 120 days. The team handled post-launch hypercare and ongoing support. I worked with Citi from October 2014 to May 2015 and also contributed to a full rewrite of Citi’s banking app, which the team later shipped.
 
 [Read the Citi case study](https://www.ashminhas.com/work/citibank/)
 
