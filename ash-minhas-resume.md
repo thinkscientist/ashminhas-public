@@ -4,7 +4,7 @@
 
 Jersey City, NJ · [ashminhas@gmail.com](mailto:ashminhas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ashminhas/)
 
-I’ve spent 20 years in engineering and architecture. I led a 49-person mobile banking rebuild at Lloyds, built international teams at IBM and advised financial institutions on AI strategy. I’m a co-inventor on two US patents.
+I’ve spent 20 years in engineering and architecture. I led a 49-person mobile banking rebuild at Lloyds, built international teams at IBM and advised banks on AI strategy. Today I lead a technical team and build AI prototypes. I’m a co-inventor on two US patents.
 
 [Portfolio](https://www.ashminhas.com/) · [Two-page PDF](https://www.ashminhas.com/ash-minhas-resume.pdf)
 
@@ -18,12 +18,36 @@ _Oct 2017 – present · New York, NY_
 
 _Oct 2024 – present_
 
-I lead a seven-person technical team, set engineering standards and review architecture and code. I work with IBM Research and product teams to evaluate AI tools and build working examples for developers at launch. I oversee hiring, performance reviews, salary recommendations and promotions.
+I set technical direction for a team of seven and work with IBM Research and watsonx product teams on AI model launches. I test new capabilities, build prototypes and review architecture and code. I oversee hiring, performance reviews, salary recommendations and promotions.
 
-- I tested Granite 3 and 3.1 on Ollama and watsonx at launch and worked with IBM Research to resolve compatibility issues.
-- I coached the team as they wrote coding standards and automated checks for our public GitHub repository. I review and approve changes before publication.
+- I developed reusable code to quantize pre-release Granite models and coached colleagues to run them independently on laptops.
+- I tested Llama 4 on watsonx.ai before launch and developed prompts to identify exercise equipment in photos for a personal trainer demo.
+- I built a Python prototype using DeepSeek-R1 and retrieval-augmented generation (RAG) to draft responses to enterprise requests for proposals.
 - I promoted two team members and coached two others who moved into developer advocacy and technical education.
-- I worked with the IBM Bob product team to understand its capabilities, then led my team in choosing use cases and building launch demos.
+
+##### Preparing Granite for local inference
+
+I coordinated access to pre-release model checkpoints with IBM Research and alerted the team as new builds became available. I converted checkpoints to GGUF, quantized them and ran them on my laptop using llama.cpp and Ollama. I also tested Granite 3 and 3.1 on watsonx.ai and reported compatibility issues directly to researchers through launch day.
+
+I walked a colleague through my quantization code. He adapted it into a published comparison of quantization levels. Over successive releases, several team members learned to prepare and run models independently. I continued to guide use case selection and troubleshoot problems with them.
+
+[AI model launches](https://www.ashminhas.com/work/ibm-ai/)
+
+##### Designing multimodal applications with Granite Vision and Llama 4
+
+A colleague and I came up with an AI stylist. I proposed using Granite Vision 3.2 to identify clothing and a separate Granite reasoning model to assemble outfits. I showed her how to package the demo in Streamlit.
+
+I adapted that pattern for a personal trainer using Llama 4 Scout. I worked with the watsonx product and engineering teams to test the pre-release inference endpoint and refine the image recognition prompts. My colleague developed the tutorial, which used the same model to recommend workouts based on the available equipment.
+
+##### Drafting enterprise proposals with DeepSeek-R1
+
+My experience writing proposals at IBM Consulting inspired this prototype. Early responses were generic, so I combined a public New York State RFP with two IBM Cloud articles to give the model context about the buyer’s requirements and IBM’s capabilities.
+
+I converted the RFP to Markdown with Docling and used LangChain to split the sources into 500-character chunks with a 50-character overlap. I generated embeddings locally with Ollama and indexed them in FAISS. The application retrieved ten passages per query for DeepSeek-R1 Distill Llama 70B on watsonx.ai.
+
+In my judgment, the result was a useful starting point that still needed substantial review. I walked a colleague through the implementation. She refined the example and wrote the tutorial we published together.
+
+[DeepSeek-R1 proposal prototype](https://www.ashminhas.com/work/deepseek-rfp/)
 
 ##### Teaching engineering practices through code review
 
@@ -33,29 +57,27 @@ They wrote the coding standards and contribution guidelines and implemented auto
 
 [IBM Labs developer tutorials on GitHub](https://github.com/IBM-Labs/developer-tutorials)
 
-##### Granite and IBM Bob launch readiness
+##### Preparing developer demos for IBM Bob
 
-An example that worked on one runtime could fail on another. On release day I reported problems directly to IBM Research, worked with the researchers to get the models running and checked that developers could reproduce our examples.
-
-Early access to IBM Bob gave us time to explore the product with its developers. My team and I chose software engineering tasks that would show what Bob could do. I reviewed the code and demos before publication.
-
-[Read the Granite case study](https://www.ashminhas.com/work/ibm-ai/)
+Early access to IBM Bob gave me time to explore the product with its developers. I led my team in selecting software engineering tasks that would demonstrate its capabilities at launch. I reviewed the code and demos before publication.
 
 #### Engagement Leader · IBM Innovation Studio
 
 _Jul 2022 – Oct 2024_
 
-I designed and led 51 executive engagements across 11 countries with IBM account teams and technical specialists. Together, these engagements influenced $405M in IBM’s sales pipeline. Clients were weighing investments in IBM Z mainframes, storage hardware, other enterprise technologies and consulting services.
+I led 51 executive engagements across 11 countries that influenced $405M in IBM’s sales pipeline. My work ranged from studio tours and executive briefings to workshops on IBM Z mainframes, storage, enterprise technology and consulting services.
 
 - I worked with account teams to understand each client’s priorities, then set the agenda and brought in the right IBM specialists.
 - I tailored each workshop to the decision at hand. I used IBM Design Thinking and Gamestorming techniques to help executive vice presidents, business unit leaders and heads of engineering and architecture compare options.
-- For financial services clients evaluating generative AI, I adapted the Market Opportunity Navigator to compare potential value with implementation effort, data availability and regulatory constraints.
+- I helped startups explore partnerships with IBM and worked with business partners to identify services they could offer clients using IBM technology.
 
-##### How executives compared generative AI investments
+##### Evaluating data and AI opportunities in commercial banking
 
-I created reusable exercises and templates for these AI workshops. Business leaders identified where AI might change an outcome. Engineering leaders assessed the work involved and whether they could use the data they needed.
+I adapted the Market Opportunity Navigator into reusable exercises for financial services clients evaluating AI investments. At a large US bank, I facilitated a session for about 25 people exploring how transaction data could help commercial clients.
 
-We mapped the opportunities on a value-versus-feasibility matrix. It gave executives a common basis for deciding what to investigate first and made data and regulatory constraints visible to the account teams responsible for follow-up.
+We considered cash flow forecasts, industry benchmarking, lending opportunities, a chatbot and services the bank could develop jointly with clients. I guided participants as they weighed potential value against implementation effort, data availability and regulatory constraints.
+
+Participants left with a visual opportunity matrix and their own assessment of which ideas were feasible and worth pursuing. The IBM account team took the work forward.
 
 [Read the AI strategy case study](https://www.ashminhas.com/work/ai-strategy/)
 
@@ -191,7 +213,7 @@ I joined CSC as a graduate storage engineer and progressed into solution archite
 
 **Leadership** — Engineering management · Technical presales · Hiring and coaching · AI strategy · Executive advisory
 
-**Applied AI** — Generative AI · Runtime testing · LLM integration · RAG · Model Context Protocol (MCP) · Claude API
+**Applied AI** — Generative AI · Model quantization · watsonx.ai · LangChain · RAG · MCP · Claude API
 
 **Architecture** — Solution architecture · Cloud computing · Azure · Microservices · Azure DevOps · Terraform · CI/CD
 
