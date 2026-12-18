@@ -67,7 +67,7 @@ Early access to IBM Bob gave me time to explore the product with its developers.
 
 _Jul 2022 – Oct 2024_
 
-I led 51 executive engagements across 11 countries that influenced $405M in IBM’s sales pipeline. My work ranged from studio tours and executive briefings to workshops on IBM Z mainframes, storage, enterprise technology and consulting services.
+In New York, I led 51 executive engagements for client delegations from 11 countries. These engagements influenced $405M in IBM’s sales pipeline. My work ranged from studio tours and executive briefings to workshops on IBM Z mainframes, storage, enterprise technology and consulting services.
 
 - I worked with account teams to understand each client’s priorities, then set the agenda and brought in the right IBM specialists.
 - I tailored each workshop to the decision at hand. I used IBM Design Thinking and Gamestorming techniques to help executive vice presidents, business unit leaders and heads of engineering and architecture compare options.
