@@ -154,7 +154,7 @@ _Oct 2014 – Dec 2016 · London, UK_
 I joined the Apple and IBM partnership early to help enterprise clients identify where mobile technology could improve day-to-day work. I worked with local Apple teams to bring clients to design workshops in Cupertino and turn the findings into business cases, architectures and delivery plans.
 
 - To test our assumptions, I spent my first few days on the BSH project shadowing a field service engineer on washing machine repair calls across London. Those visits helped us decide what the iPad app needed to do and which skills to look for as we built the team.
-- As Citi’s solution architect for Apple Watch, I proposed an independent release strategy that kept the bank ready for launch despite an unknown deadline.
+- I designed the architecture for Citi Mobile Lite and co-led the team that delivered the first banking app for Apple Watch in 120 days.
 
 ##### BSH Hausgeräte · What we learned on repair calls
 
@@ -164,11 +164,11 @@ I worked with BSH and Apple to define the apps’ requirements. We based the bus
 
 [Apple’s BSH Hausgeräte case study](https://www.apple.com/business/enterprise/success-stories/manufacturing/bsh/)
 
-##### Citi · Banking on Apple Watch before launch
+##### Citi · The first banking app for Apple Watch
 
-We had limited access to Apple Watch hardware and no confirmed launch date. I proposed a separate app with a small set of banking features so the work could progress outside the main banking app’s release cycle.
+Citi wanted to be first to market. We had limited access to Apple Watch hardware and no confirmed launch date. I proposed a separate app with a focused set of features so we could ship independently of Citi’s main banking app.
 
-I coordinated security and integration decisions with Citi and IBM leadership and co-led developers, testers and analysts across New York and California. We added features weekly and kept the last working build ready. Citi met the launch date.
+I coordinated security and integration decisions with Citi and IBM leadership and co-led developers, testers and business analysts across New York and California. We kept a tested build ready to release each week. Together with Apple and Citi, we delivered Citi Mobile Lite in 120 days.
 
 [Read the Citi case study](https://www.ashminhas.com/work/citibank/)
 
